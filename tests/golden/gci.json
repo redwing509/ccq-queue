@@ -1,0 +1,154 @@
+[
+ {
+  "args": [
+   1.0,
+   1.1,
+   1.5,
+   2.0
+  ],
+  "out": {
+   "f_fine": 1.0,
+   "f_mid": 1.1,
+   "f_coarse": 1.5,
+   "r": 2.0,
+   "safety": 1.25,
+   "p": 1.9999999999999984,
+   "monotonic": true,
+   "gci_fine": 0.04166666666666677,
+   "note": "MODEL-ONLY. ASME V&V 20 three-grid GCI."
+  }
+ },
+ {
+  "args": [
+   0.98,
+   1.0,
+   1.08,
+   1.5
+  ],
+  "out": {
+   "f_fine": 0.98,
+   "f_mid": 1.0,
+   "f_coarse": 1.08,
+   "r": 1.5,
+   "safety": 1.25,
+   "p": 3.4190225827029095,
+   "monotonic": true,
+   "gci_fine": 0.008503401360544225,
+   "note": "MODEL-ONLY. ASME V&V 20 three-grid GCI."
+  }
+ },
+ {
+  "args": [
+   1.0,
+   1.0,
+   1.2,
+   2.0
+  ],
+  "out": {
+   "f_fine": 1.0,
+   "f_mid": 1.0,
+   "f_coarse": 1.2,
+   "r": 2.0,
+   "safety": 1.25,
+   "p": null,
+   "monotonic": false,
+   "gci_fine": null,
+   "note": "MODEL-ONLY. ASME V&V 20 three-grid GCI. Sequence not monotonic; GCI not declared."
+  }
+ },
+ {
+  "args": [
+   1.0,
+   1.2,
+   1.1,
+   2.0
+  ],
+  "out": {
+   "f_fine": 1.0,
+   "f_mid": 1.2,
+   "f_coarse": 1.1,
+   "r": 2.0,
+   "safety": 1.25,
+   "p": null,
+   "monotonic": false,
+   "gci_fine": null,
+   "note": "MODEL-ONLY. ASME V&V 20 three-grid GCI. Sequence not monotonic; GCI not declared."
+  }
+ },
+ {
+  "args": [
+   2.5,
+   2.4,
+   2.0,
+   2.0
+  ],
+  "out": {
+   "f_fine": 2.5,
+   "f_mid": 2.4,
+   "f_coarse": 2.0,
+   "r": 2.0,
+   "safety": 1.25,
+   "p": 1.9999999999999984,
+   "monotonic": true,
+   "gci_fine": 0.016666666666666708,
+   "note": "MODEL-ONLY. ASME V&V 20 three-grid GCI."
+  }
+ },
+ {
+  "args": [
+   0.0,
+   0.1,
+   0.3,
+   2.0
+  ],
+  "out": {
+   "f_fine": 0.0,
+   "f_mid": 0.1,
+   "f_coarse": 0.3,
+   "r": 2.0,
+   "safety": 1.25,
+   "p": 0.9999999999999999,
+   "monotonic": true,
+   "gci_fine": null,
+   "note": "MODEL-ONLY. ASME V&V 20 three-grid GCI."
+  }
+ },
+ {
+  "args": [
+   5.0,
+   5.01,
+   5.05,
+   1.25
+  ],
+  "out": {
+   "f_fine": 5.0,
+   "f_mid": 5.01,
+   "f_coarse": 5.05,
+   "r": 1.25,
+   "safety": 1.25,
+   "p": 6.212567439010879,
+   "monotonic": true,
+   "gci_fine": 0.0008333333333332908,
+   "note": "MODEL-ONLY. ASME V&V 20 three-grid GCI."
+  }
+ },
+ {
+  "args": [
+   0.001,
+   0.0012,
+   0.002,
+   3.0
+  ],
+  "out": {
+   "f_fine": 0.001,
+   "f_mid": 0.0012,
+   "f_coarse": 0.002,
+   "r": 3.0,
+   "safety": 1.25,
+   "p": 1.2618595071429155,
+   "monotonic": true,
+   "gci_fine": 0.0833333333333332,
+   "note": "MODEL-ONLY. ASME V&V 20 three-grid GCI."
+  }
+ }
+]

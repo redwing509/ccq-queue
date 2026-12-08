@@ -1,0 +1,21 @@
+{
+ "profile": "box",
+ "slots": 3,
+ "pending": 14,
+ "running": 0,
+ "done": 1,
+ "failed": 0,
+ "paused": false,
+ "pause_reason": null,
+ "status_time": "2026-12-07 12:00:00 PST",
+ "pending_est_core_h": 0.1,
+ "grid_remaining_est_core_h": 2640.1,
+ "total_queued_est_wall_h": 880.1,
+ "running_jobs": [
+  {
+   "job": "30-mc_uncertainty_x.json",
+   "pid": 1,
+   "elapsed_s": 2
+  }
+ ]
+}
